@@ -3,9 +3,7 @@ import matplotlib.animation as animation
 import random
 
 
-# ─────────────────────────────────────────
-#  SORTING ALGORITHMS (generator-based)
-# ─────────────────────────────────────────
+
 
 def bubble_sort(arr):
     n = len(arr)
@@ -74,9 +72,7 @@ def _merge(arr, left, mid, right):
         k += 1
         yield arr, k - 1, right
 
-# ─────────────────────────────────────────
-#  VISUALIZER
-# ─────────────────────────────────────────
+
 
 def visualize(algorithm_name, arr, generator):
     fig, ax = plt.subplots(figsize=(12, 6))
@@ -148,7 +144,7 @@ def get_algorithm(choice, arr):
 
 def main():
     print("\n" + "=" * 45)
-    print("   🔵  SORTING VISUALIZER — by Kratika")
+    print("    SORTING VISUALIZER — by Kratika")
     print("=" * 45)
     print("  [1] Bubble Sort")
     print("  [2] Selection Sort")
@@ -164,10 +160,10 @@ def main():
 
     name, gen = get_algorithm(choice, arr[:])
     if name is None:
-        print("  ❌ Invalid choice!")
+        print("  Invalid choice!")
         return
 
-    print(f"\n  ✅ Visualizing {name} on {size} elements...\n")
+    print(f"\n  Visualizing {name} on {size} elements...\n")
     visualize(name, arr, gen)
 
 if __name__ == "__main__":
